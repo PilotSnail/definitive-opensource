@@ -2,6 +2,7 @@
 
 ## Potentially Abandoned:
 - WebUI Forge
+- Fooocus
 - GPT crawler
 - GPT4ALL
 - R2R
@@ -10,6 +11,7 @@
 - Olive
 - zsh-autosuggestions
 - Quill
+- Script Kit
 - Second Me
 - GitHub Desktop - The Linux Fork
 - CodiMD
@@ -30,6 +32,7 @@
 - Overseerr
 - Reor
 - File Browser
+- Ueli
 - windsurf.vim
 - UI-TARS
 - Airweave
