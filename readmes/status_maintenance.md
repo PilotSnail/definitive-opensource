@@ -27,8 +27,8 @@
 - AgentGPT
 - h2oGPT
 - Verba
+- Tabby
 - Roo Code
-- Void
 - Overseerr
 - Reor
 - File Browser
