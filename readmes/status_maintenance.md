@@ -32,6 +32,7 @@
 - Roo Code
 - Overseerr
 - Reor
+- Hammerspoon
 - File Browser
 - Ueli
 - windsurf.vim
